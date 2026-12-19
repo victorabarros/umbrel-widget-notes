@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="Widget Notes editor">
+  <rect width="1200" height="720" fill="#f4f1ea"/>
+  <rect x="0" y="0" width="1200" height="88" fill="#efe8db"/>
+  <text x="64" y="56" fill="#1f1a14" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">Widget Notes</text>
+  <rect x="980" y="24" width="156" height="44" rx="22" fill="#c45c26"/>
+  <text x="1010" y="53" fill="#fff" font-family="Segoe UI, sans-serif" font-size="20">New note</text>
+  <rect x="64" y="120" width="1072" height="72" rx="16" fill="#f3d7c4"/>
+  <text x="88" y="164" fill="#1f1a14" font-family="Segoe UI, sans-serif" font-size="20">Notes in this app are not private. Pin a note only if it may appear on the home screen.</text>
+  <text x="64" y="250" fill="#1f1a14" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">Title</text>
+  <rect x="64" y="268" width="1072" height="64" rx="14" fill="#fffdf8" stroke="#e4dccf"/>
+  <text x="88" y="308" fill="#1f1a14" font-family="Segoe UI, sans-serif" font-size="24">Kitchen</text>
+  <text x="64" y="380" fill="#1f1a14" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">Note</text>
+  <rect x="64" y="398" width="1072" height="200" rx="14" fill="#fffdf8" stroke="#e4dccf"/>
+  <text x="88" y="448" fill="#1f1a14" font-family="Segoe UI, sans-serif" font-size="24">Buy coffee beans</text>
+  <rect x="64" y="628" width="120" height="48" rx="24" fill="#c45c26"/>
+  <text x="98" y="659" fill="#fff" font-family="Segoe UI, sans-serif" font-size="20">Save</text>
+  <rect x="200" y="628" width="220" height="48" rx="24" fill="#fffdf8" stroke="#e4dccf"/>
+  <text x="224" y="659" fill="#1f1a14" font-family="Segoe UI, sans-serif" font-size="20">Pin to home screen</text>
+</svg>

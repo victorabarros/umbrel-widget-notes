@@ -1,0 +1,55 @@
+manifestVersion: 1
+id: widget-notes-app
+storage:
+  dataRoot: data
+category: files
+name: Widget Notes
+version: "0.1.0"
+tagline: Pin one note to your Umbrel home screen
+icon: https://raw.githubusercontent.com/victorabarros/umbrel-widget-notes/main/assets/icon.svg
+description: >-
+  Widget Notes keeps a few markdown notes and can show one pinned note on the Umbrel home screen. Open the app, write a note, and pin it. Then add the Widget Notes widget: right-click the home screen and choose Edit widgets.
+
+
+  Notes in this app are not private. The pinned note is visible on the Umbrel home screen. Umbrel also reads that pinned note from this app with no password, and other apps on the Umbrel Docker network can request the same widget address. Nothing is shown until you pin a note. Only the pinned note is returned. Other notes stay in the app, but they are still not encrypted.
+
+
+  If you share this app with an Umbrel member account, that person can also use the widget.
+
+
+  The home-screen card can show a title, one short preview line, and Edit and New buttons. Editing happens in the app, not on the home screen.
+releaseNotes: >-
+  First release. Create notes, pin one note, and show it on the Umbrel home screen.
+developer: Victor Barros
+website: https://github.com/victorabarros/umbrel-widget-notes
+dependencies: []
+repo: https://github.com/victorabarros/umbrel-widget-notes
+support: https://github.com/victorabarros/umbrel-widget-notes/issues
+port: 8473
+gallery:
+  - https://raw.githubusercontent.com/victorabarros/umbrel-widget-notes/main/assets/gallery-1.svg
+  - https://raw.githubusercontent.com/victorabarros/umbrel-widget-notes/main/assets/gallery-2.svg
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+widgets:
+  - id: "pinned"
+    type: "text-with-buttons"
+    refresh: "30s"
+    endpoint: "server:8080/widgets/pinned"
+    link: "/edit"
+    example:
+      type: "text-with-buttons"
+      link: "/edit"
+      title: "Kitchen"
+      text: "Buy coffee beans"
+      subtext: "Pinned note"
+      buttons:
+        - text: "Edit"
+          icon: "pencil"
+          link: "/edit"
+        - text: "New"
+          icon: "plus"
+          link: "/new"
+submitter: Victor Barros
+submission: https://github.com/victorabarros/umbrel-widget-notes
