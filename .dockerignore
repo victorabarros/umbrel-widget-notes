@@ -1,0 +1,9 @@
+.git
+.github
+.data
+**/.DS_Store
+README.md
+LICENSE
+assets
+widget-notes-app
+umbrel-app-store.yml

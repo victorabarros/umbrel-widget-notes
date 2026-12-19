@@ -1,0 +1,4 @@
+.data/
+*.exe
+widget-notes
+.DS_Store
